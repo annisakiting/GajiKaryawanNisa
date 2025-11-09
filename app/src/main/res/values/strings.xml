@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Gaji Karyawan Annisa</string>
+
+    <string name="isi_petunjuk_penggunaan">
+        1. Jalankan Aplikasi\n
+        2. Pilih Icon Gaji Pegawai untuk menjalankan simulasi\n
+        3. Pilih petunjuk penggunaan untuk cara penggunaan\n
+        4. Pilih Tentang Aplikasi untuk informasi tentang aplikasi\n
+        5. Pilih Exit untuk keluar aplikasi
+    </string>
+
+</resources>

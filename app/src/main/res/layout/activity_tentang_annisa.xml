@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Menggunakan CardView untuk efek sudut melengkung dan penataan di tengah -->
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#DDDDDD"> <!-- Warna latar belakang agar CardView terlihat jelas -->
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_margin="30dp"
+        app:cardCornerRadius="15dp"
+        app:cardElevation="8dp"
+        android:background="#FFFFFF">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="25dp"
+            android:background="#FFFFFF">
+
+            <!-- Judul Halaman -->
+            <TextView
+                android:id="@+id/tv_title_tentang"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="TENTANG APLIKASI"
+                android:textSize="20sp"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:gravity="center_horizontal"
+                android:paddingBottom="20dp"/>
+
+            <!-- Konten Informasi Aplikasi -->
+            <TextView
+                android:id="@+id/tv_content_tentang"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/tv_title_tentang"
+                android:text="Sallary Counting Versi 1.0\n\nBy: UAS Universitas Hang Tuah Pekanabaru\n\n\nEmail:\nherianto.sy@gmail.com"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4dp"
+                android:paddingBottom="50dp"/>
+
+            <!-- Tombol Kembali (ID PENTING: btkembali) -->
+            <Button
+                android:id="@+id/btkembali"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/tv_content_tentang"
+                android:layout_centerHorizontal="true"
+                android:text="Kembali"
+                android:backgroundTint="#CCCCCC"
+                android:textColor="#000000"
+                android:paddingStart="30dp"
+                android:paddingEnd="30dp"/>
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+</RelativeLayout>
